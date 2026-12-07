@@ -1,10 +1,23 @@
-# Hi there I'm Sangari B-Aspiring Python Full Stack Developer!
+Hi, I'm Sangari Balasubramaniyan 👋
 
-##  About Me
-- 🌱 I’m currently learning Python Full Stack Development
-- 💞️ I have knowledge of Python, Html, CSS, Javascript, SQL
-- 📫 My goal is to become a skilled full stack developer and contribute to exciting projects.
-- ⚡ Fun fact: I love solving coding challenges and building creative apps!
- 
+Python Backend Developer | Full Stack Developer | AI Application Developer
 
+I'm a Full Stack Developer with around 1.5 years of experience building backend services, REST APIs, and full-stack applications.
 
+I enjoy solving real-world engineering problems, developing scalable backend systems, and exploring AI-powered applications.
+
+🚀 Technical Skills
+
+Languages: Python, JavaScript, TypeScript, SQL
+
+Backend: FastAPI, Node.js, NestJS, Django
+
+Frontend: React.js, HTML5, CSS3
+
+Databases: PostgreSQL, MySQL, Redis
+
+Cloud & DevOps: AWS S3, Docker, Git, GitHub Actions
+
+AI & GenAI: LLMs, RAG, LangChain, AI Chatbots
+
+Testing & Tools: Pytest, Postman, Swagger, SQLAlchemy
