@@ -32,16 +32,20 @@ I'm currently open to **Python Backend, Full Stack, and AI Application Developer
 
 ---
 
-## 🚀 Featured Project
+## 🤖 Featured Project
 
-### [Sweety – Blood Glucose Tracker](https://github.com/sangaribalasubramaniyen/sweety-glucose-tracker)
+### [AI Document Q&A Chatbot (RAG)](https://github.com/sangaribalasubramaniyen/ai-doc-chatbot)
 
-A full-stack application for recording daily glucose readings and viewing daily, month-to-date, and previous-month reports.
+An AI-powered chatbot that answers questions about uploaded PDF documents using Retrieval-Augmented Generation (RAG).
 
-- Built with **React, Node.js, Express, and PostgreSQL**
-- Includes authentication, session handling, and user-specific data access
-- Supports reading validation, reporting, and a monthly trend chart
-- Includes server and client tests
+- Built with **Python and FastAPI**
+- Uses **LangChain and Groq (LLaMA 3.1)** to generate answers
+- Converts PDF content into chunks and creates embeddings using Hugging Face embeddings
+- Stores and retrieves relevant document chunks using **Chroma vector database**
+- Retrieves the top 3 relevant chunks and uses them as context for answer generation
+- Includes a simple **HTML and JavaScript** frontend
+
+**Core workflow:** PDF ingestion → Text chunking → Embeddings → Chroma retrieval → Context-based LLM response.
 
 ---
 
