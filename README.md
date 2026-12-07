@@ -4,7 +4,7 @@
 
 I'm a developer with around **1.5 years of professional experience** building backend services, REST APIs, and full-stack applications. I enjoy solving practical engineering problems, building reliable systems, and exploring AI-powered applications.
 
-I'm currently open to **Python Backend, Backend, Full Stack, and AI Application Developer** opportunities.
+I'm currently open to **Python Backend, Full Stack, and AI Application Developer** opportunities.
 
 ---
 
